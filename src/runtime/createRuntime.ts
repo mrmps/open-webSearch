@@ -5,6 +5,7 @@ import { searchLinuxDo } from '../engines/linuxdo/linuxdo.js';
 import { searchCsdn } from '../engines/csdn/csdn.js';
 import { searchDuckDuckGo } from '../engines/duckduckgo/index.js';
 import { searchExa } from '../engines/exa/index.js';
+import { searchContext } from '../engines/context/index.js';
 import { searchBrave } from '../engines/brave/index.js';
 import { searchJuejin } from '../engines/juejin/index.js';
 import { searchStartpage } from '../engines/startpage/index.js';
@@ -49,6 +50,7 @@ function createDefaultSearchExecutors(): SearchEngineExecutorMap {
         csdn: searchCsdn,
         duckduckgo: searchDuckDuckGo,
         exa: searchExa,
+        context: searchContext,
         brave: searchBrave,
         juejin: searchJuejin,
         startpage: searchStartpage,

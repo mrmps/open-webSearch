@@ -8,6 +8,7 @@ const SUPPORTED_ENGINES = [
     'csdn',
     'duckduckgo',
     'exa',
+    'context',
     'brave',
     'juejin',
     'startpage',
@@ -47,6 +48,7 @@ const successCases: SuccessCase[] = [
     { input: ['Hacker News'], expected: ['hackernews'] },
     { input: ['hacker-news'], expected: ['hackernews'] },
     { input: ['hn'], expected: ['hackernews'] },
+    { input: ['Context'], expected: ['context'] },
     { input: ['Keenable'], expected: ['keenable'] }
 ];
 

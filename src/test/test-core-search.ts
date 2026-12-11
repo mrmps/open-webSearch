@@ -56,6 +56,7 @@ function testNormalizeEngineName(): void {
         'csdn',
         'duckduckgo',
         'exa',
+        'context',
         'brave',
         'juejin',
         'startpage',

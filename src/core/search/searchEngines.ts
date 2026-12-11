@@ -5,6 +5,7 @@ export const SUPPORTED_SEARCH_ENGINES = [
     'csdn',
     'duckduckgo',
     'exa',
+    'context',
     'brave',
     'juejin',
     'startpage',
@@ -32,6 +33,8 @@ export function normalizeEngineName(engine: string): string {
             return 'duckduckgo';
         case 'exa':
             return 'exa';
+        case 'context':
+            return 'context';
         case 'brave':
             return 'brave';
         case 'juejin':

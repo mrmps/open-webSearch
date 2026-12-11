@@ -6,6 +6,7 @@ Engine choice is heuristic, not mandatory. If a preferred engine is unavailable,
 
 - Prefer `startpage` for general English-language discovery.
 - Use `bing` when Startpage is insufficient or when a second broad engine is useful.
+- `context` offers keyless basic search for personal agent sessions and API trials, with up to 10 results. It is rate limited, may be refused, and does not include Highlights or page content; it is not intended for production traffic.
 
 ## Chinese-language or China-hosted sources
 
